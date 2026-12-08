@@ -1,66 +1,98 @@
 
-<section class="page active" data-page="welcome" id="page-welcome">
-  <div class="wrap birthday-welcome">
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-    <div class="balloon b1">🎈</div>
-    <div class="balloon b2">🎈</div>
-    <div class="balloon b3">🎈</div>
-    <div class="balloon b4">🎈</div>
+  <title>Happy Birthday</title>
 
-    <div class="wish-sparkle">✦　✧　♡　✧　✦</div>
+  <!-- CSS file -->
+  <link rel="stylesheet" href="./style.css">
 
-    <div class="birthday-tag">A DAY FULL OF HAPPINESS</div>
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Caveat:wght@400;600;700&family=Playfair+Display:wght@400;600;700&display=swap" rel="stylesheet">
+</head>
 
-    <p class="birthday-script">A little celebration for someone special</p>
+<body>
 
-    <h1>
-      Happy Birthday
-      <span>Beautiful Soul!</span>
-    </h1>
+  <section class="page active" data-page="welcome" id="page-welcome">
 
-    <p class="birthday-intro">
-      Today is your day. Forget the worries, enjoy every little moment
-      and let happiness surround you.
-    </p>
+    <div class="wrap birthday-welcome">
 
-    <div class="birthday-wish-cards">
-      <article class="birthday-wish-card">
-        <span>🌸</span>
-        <h3>Endless Happiness</h3>
-        <p>May your smile never fade and your heart always stay happy.</p>
-      </article>
+      <div class="balloon b1">🎈</div>
+      <div class="balloon b2">🎈</div>
+      <div class="balloon b3">🎈</div>
+      <div class="balloon b4">🎈</div>
 
-      <article class="birthday-wish-card">
-        <span>✨</span>
-        <h3>Beautiful Dreams</h3>
-        <p>May every little dream find its way into your reality.</p>
-      </article>
+      <div class="wish-sparkle">✦　✧　♡　✧　✦</div>
 
-      <article class="birthday-wish-card">
-        <span>💖</span>
-        <h3>Lots of Love</h3>
-        <p>May your life always be surrounded by love, laughter and magic.</p>
-      </article>
+      <div class="birthday-tag">A DAY FULL OF HAPPINESS</div>
+
+      <p class="birthday-script">
+        A little celebration for someone special
+      </p>
+
+      <h1>
+        Happy Birthday
+        <span>Beautiful Soul!</span>
+      </h1>
+
+      <p class="birthday-intro">
+        Today is your day. Forget the worries, enjoy every little moment
+        and let happiness surround you.
+      </p>
+
+      <div class="birthday-wish-cards">
+
+        <article class="birthday-wish-card">
+          <span>🌸</span>
+          <h3>Endless Happiness</h3>
+          <p>May your smile never fade and your heart always stay happy.</p>
+        </article>
+
+        <article class="birthday-wish-card">
+          <span>✨</span>
+          <h3>Beautiful Dreams</h3>
+          <p>May every little dream find its way into your reality.</p>
+        </article>
+
+        <article class="birthday-wish-card">
+          <span>💖</span>
+          <h3>Lots of Love</h3>
+          <p>May your life always be surrounded by love, laughter and magic.</p>
+        </article>
+
+      </div>
+
+      <div class="birthday-bottom-message">
+        <span>🎂</span>
+        <p>You're special. Today, tomorrow and always!</p>
+        <span>🎉</span>
+      </div>
+
+      <!-- Hidden defaults for existing JavaScript -->
+      <div hidden>
+        <input id="recipient-name" value="Beautiful Soul">
+        <input id="sender-name" value="Someone special">
+        <textarea id="custom-message"></textarea>
+      </div>
+
+      <button class="btn gold" id="begin-btn">
+        Let's Celebrate <b>→</b>
+      </button>
+
+      <p class="birthday-footer">
+        MADE WITH LOVE ♡ JUST FOR YOU
+      </p>
+
     </div>
 
-    <div class="birthday-bottom-message">
-      <span>🎂</span>
-      <p>You're special. Today, tomorrow and always!</p>
-      <span>🎉</span>
-    </div>
+  </section>
 
-    <!-- Hidden defaults kept for existing birthday.js compatibility -->
-    <div hidden>
-      <input id="recipient-name" value="Beautiful Soul">
-      <input id="sender-name" value="Someone special">
-      <textarea id="custom-message"></textarea>
-    </div>
+  <script src="./birthday.js" defer></script>
 
-    <button class="btn gold" id="begin-btn">
-      Let's Celebrate <b>→</b>
-    </button>
-
-    <p class="birthday-footer">MADE WITH LOVE ♡ JUST FOR YOU</p>
-
-  </div>
-</section>
+</body>
+</html>
