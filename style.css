@@ -14,3 +14,187 @@
 @media(max-width:480px){.envelope{width:min(100%,310px);}.paper{left:5%;width:90%;padding:13px 14px;}.paper .letter-copy{font-size:10px;}}
 
 .paper .letter-custom{display:block;width:100%;margin-top:5px;padding-top:6px;border-top:1px solid #b99b6b;color:#6f512c;font-size:11px;font-style:italic;line-height:1.45;text-align:center;white-space:pre-wrap;overflow-wrap:anywhere;}
+
+/* ===== NEW BIRTHDAY WISHES WELCOME PAGE ===== */
+
+.birthday-welcome {
+  position: relative;
+  min-height: 85vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  padding: 65px 18px 90px;
+  overflow: hidden;
+}
+
+.birthday-tag {
+  color: #e9c77e;
+  letter-spacing: 4px;
+  font-size: 11px;
+  font-weight: 700;
+  margin-bottom: 24px;
+}
+
+.birthday-script {
+  font-family: 'Caveat', cursive;
+  font-size: clamp(22px, 5vw, 32px);
+  color: #f4c6d5;
+  margin: 0 0 10px;
+}
+
+.birthday-welcome h1 {
+  font-family: 'Playfair Display', serif;
+  font-size: clamp(42px, 9vw, 76px);
+  line-height: 1.12;
+  margin: 0;
+  color: #fff5e9;
+}
+
+.birthday-welcome h1 span {
+  display: block;
+  font-style: italic;
+  color: #edc7d5;
+}
+
+.birthday-intro {
+  max-width: 540px;
+  line-height: 1.8;
+  color: #c7bdc6;
+  margin: 22px auto 35px;
+}
+
+.birthday-wish-cards {
+  width: 100%;
+  max-width: 850px;
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 15px;
+  margin-bottom: 28px;
+}
+
+.birthday-wish-card {
+  padding: 25px 16px;
+  border: 1px solid rgba(240, 198, 213, .25);
+  border-radius: 22px;
+  background: linear-gradient(
+    145deg,
+    rgba(255, 255, 255, .09),
+    rgba(255, 255, 255, .025)
+  );
+  backdrop-filter: blur(8px);
+  animation: wishFloat 4s ease-in-out infinite;
+}
+
+.birthday-wish-card:nth-child(2) {
+  animation-delay: .5s;
+}
+
+.birthday-wish-card:nth-child(3) {
+  animation-delay: 1s;
+}
+
+.birthday-wish-card > span {
+  font-size: 32px;
+}
+
+.birthday-wish-card h3 {
+  color: #f1d39c;
+  font-family: 'Playfair Display', serif;
+  margin: 14px 0 8px;
+}
+
+.birthday-wish-card p {
+  color: #c9c1c8;
+  font-size: 13px;
+  line-height: 1.7;
+  margin: 0;
+}
+
+.birthday-bottom-message {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 12px;
+  color: #f3d9e2;
+  margin: 5px 0 25px;
+}
+
+.birthday-bottom-message span {
+  font-size: 23px;
+}
+
+.birthday-bottom-message p {
+  font-family: 'Caveat', cursive;
+  font-size: 23px;
+}
+
+.birthday-welcome .btn {
+  min-width: 220px;
+  margin-top: 8px;
+}
+
+.birthday-footer {
+  font-size: 10px;
+  letter-spacing: 3px;
+  color: #8f8490;
+  margin-top: 30px;
+}
+
+.wish-sparkle {
+  color: #eacb88;
+  letter-spacing: 10px;
+  margin-bottom: 20px;
+}
+
+.balloon {
+  position: absolute;
+  font-size: 48px;
+  animation: balloonFloat 5s ease-in-out infinite;
+  pointer-events: none;
+}
+
+.b1 { left: 5%; top: 15%; }
+.b2 { right: 6%; top: 23%; animation-delay: 1s; }
+.b3 { left: 12%; bottom: 13%; animation-delay: 2s; }
+.b4 { right: 10%; bottom: 12%; animation-delay: 1.5s; }
+
+@keyframes balloonFloat {
+  0%, 100% { transform: translateY(0) rotate(-7deg); }
+  50% { transform: translateY(-22px) rotate(7deg); }
+}
+
+@keyframes wishFloat {
+  0%, 100% { transform: translateY(0); }
+  50% { transform: translateY(-7px); }
+}
+
+@media (max-width: 650px) {
+  .birthday-welcome {
+    padding: 55px 15px 85px;
+  }
+
+  .birthday-wish-cards {
+    grid-template-columns: 1fr;
+    max-width: 390px;
+    gap: 12px;
+  }
+
+  .birthday-wish-card {
+    padding: 19px 15px;
+  }
+
+  .birthday-wish-card > span {
+    font-size: 26px;
+  }
+
+  .b1 { left: 2%; top: 8%; }
+  .b2 { right: 2%; top: 12%; }
+  .b3 { left: 2%; bottom: 7%; }
+  .b4 { right: 2%; bottom: 7%; }
+
+  .balloon {
+    font-size: 30px;
+  }
+}
